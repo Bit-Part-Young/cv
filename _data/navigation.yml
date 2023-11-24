@@ -15,23 +15,3 @@ main:
 
   - title: "Bio"
     url: ./#about-me
-
-  #  url: ./#invited-talks
-
-  # - title: "Contact"
-  #   url: ./#contact 
-  #   right: true 
-
-  #- title: "Services"
-  #  url: ./#services
-
-  #- title: "Talks"
-  #  url: ./#invited-talks
-
-  #- title: "Teaching"
-  #  url: ./#teaching
-
-
-  #- title: "News"
-  #  url: ./#news
-
