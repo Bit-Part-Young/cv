@@ -6,7 +6,7 @@ layout: homepage
 
 <h2 style="margin: 60px 0px 10px;">Short Bio</h2>
 
-I'm currently a Phd Candidate at Shanghai Jiao Tong University.
+I'm currently a computational material science Phd Candidate at Shanghai Jiao Tong University. 
 
 
 {% include_relative _includes/education.md %}
