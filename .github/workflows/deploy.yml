@@ -14,13 +14,14 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Setup Ruby
-        run: sudo apt-get install ruby-full build-essential zlib1g-dev
-      
-      - name: Setup gems
-        run: echo '# Install Ruby Gems to ~/gems' >> ~/.bashrc |
-             echo 'export GEM_HOME="~/gems"' >> ~/.bashrc |
-             echo 'export PATH="~/gems/bin:$PATH"' >> ~/.bashrc |
-             source ~/.bashrc
+        run: |
+            sudo apt-get install ruby-full build-essential zlib1g-dev
+            export GEM_HOME="$HOME/gems"
+            export PATH="$HOME/gems/bin:$PATH"
+    #   - run: echo '# Install Ruby Gems to ~/gems' >> ~/.bashrc
+    #   - run: echo 'export GEM_HOME="~/gems"' >> ~/.bashrc
+    #   - run: echo 'export PATH="~/gems/bin:$PATH"' >> ~/.bashrc
+    #   - run: source ~/.bashrc
       
       - name: Install Jekyll
         run: gem install jekyll bundler
