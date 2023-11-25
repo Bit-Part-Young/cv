@@ -9,6 +9,8 @@ layout: homepage
 I'm currently a computational material science Phd Candidate at Shanghai Jiao Tong University. 
 
 
+{% include_relative _includes/research-interests.md %}
+
 {% include_relative _includes/education.md %}
 
 {% include_relative _includes/skills.md %}
