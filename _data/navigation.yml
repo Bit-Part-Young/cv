@@ -10,8 +10,8 @@ main:
   - title: "Skills"
     url: ./#skills
 
-  # - title: "Education"
-  #   url: ./#education
+  # - title: "Educations"
+  #   url: ./#educations
 
   - title: "Bio"
     url: ./#about-me
