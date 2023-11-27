@@ -1,6 +1,6 @@
-<h1 id="education"></h1>
+<h1 id="educations"></h1>
 
-<h2 style="margin: 60px 0px 10px;">Education</h2>
+<h2 style="margin: 60px 0px 10px;">📖 Educations</h2>
 
 
 - 2021.09 - Now, PhD, School of Material Science and Engineering, Shanghai Jiao Tong University, Shanghai
