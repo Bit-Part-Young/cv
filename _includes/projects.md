@@ -5,7 +5,7 @@
 
 ### Projects Related
 
-- High Throughput First Principle Calculation of Nb-Si Alloy Composition Design 
+- High-throughput First Principle Calculations of Nb-Si Alloy Composition Design 
 - Molecular Dynamics Simulation Study on the Impact of Point Defect Concentration on the Elastic Properties of Metal Materials
 
 ### Web Related
@@ -13,27 +13,27 @@
 - Research Group Website (informal): [Website for Group of Non-Equilibrium Solidification and Metastable Materials](https://seekanotherland.xyz/hugo-demo/)
 - Research Group Wiki (informal): [Wiki for Non-Equilibrium Materials Simulation and Computation Lab](https://seekanotherland.xyz/mkdocs-demo/)
 - Academic Homepage: [Shenlu Yang's Homepage](https://seekanotherland.xyz/cv/)
-- Personal Blog: [seekanotherland.xyz | Hexo](https://seekanotherland.xyz/hexo-demo/)
-- Personal Blog: [seekanotherland.xyz | Docusaurus](https://seekanotherland.xyz/docusaurus-demo/)
+- Personal Blog: [seekanotherland.xyz - Hexo](https://seekanotherland.xyz/hexo-demo/)
+- Personal Blog: [seekanotherland.xyz - Docusaurus](https://seekanotherland.xyz/docusaurus-demo/)
 
 ### Programming Related
 
 - [spt: Scientific matplotlib plot rcParams configuration template python package](https://github.com/Bit-Part-Young/spt)
-- [Program Test Scripts for Research](https://github.com/Bit-Part-Young/programs-test)
+- [Programs Test Scripts for Research](https://github.com/Bit-Part-Young/programs-test)
 - [Linux Dotfiles](https://github.com/Bit-Part-Young/dotfiles)
 
 ### Course Teaching Assistant Related
 
-- 2023.09 - 2024.01: Graduate Teaching Assistant for the Chinese course _Multiscale Materials Modeling and Simulation_
+- 2023.09 - 2024.01: Graduate Teaching Assistant for the Chinese course **"Multiscale Materials Modeling and Simulation"**
     - [LaTeX & Markdown Template for Report and Assignment of MMMS](https://github.com/Bit-Part-Young/report-template-MMMS)
     - [Typst Template for Report and Assignment of MMMS (WIP)](https://github.com/Bit-Part-Young/report-template-MMMS-typst)
     - [Scripts for MMMS ](https://github.com/Bit-Part-Young/MMMS-scripts)
     - [Homework Questions for MMMS](https://github.com/Bit-Part-Young/MMMS-homework-questions)
-- 2021.09 - 2022.01, 2022.09 - 2023.01: Undergraduate Teaching Assistant for the English course _Mechanical Behavior of Materials_
+- 2021.09 - 2022.01, 2022.09 - 2023.01: Undergraduate Teaching Assistant for the English course **"Mechanical Behavior of Materials"**
     - [Course Questions for MBM](https://github.com/Bit-Part-Young/MBM-course-questions)
     - [Homework Questions for MBM](https://github.com/Bit-Part-Young/MBM-homework-questions)
 
 ### Misc
 
-- [Graduate Course Materials for SMSE at SJTU](https://github.com/Bit-Part-Young/courses-mse-sjtu)
-- [Undergraduate Course Materials for SMSE at USTB](https://github.com/Bit-Part-Young/courses-mse-ustb)
+- [Graduate Course Resourses for SMSE at SJTU](https://github.com/Bit-Part-Young/courses-mse-sjtu)
+- [Undergraduate Course Resourses for SMSE at USTB](https://github.com/Bit-Part-Young/courses-mse-ustb)
