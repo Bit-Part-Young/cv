@@ -2,8 +2,7 @@
 
 <h2 style="margin: 60px 0px 10px;">Projects</h2>
 
-
-###  Projects Related
+### Projects Related
 
 - High-throughput First Principle Calculations of Nb-Si Alloy Composition Design 
 - Molecular Dynamics Simulation Study on the Impact of Point Defect Concentration on the Elastic Properties of Metal Materials
@@ -27,16 +26,22 @@ Note: **Data of above projects will be made available on request.**
 
 ### Course Teaching Assistant Related
 
-- 2023.09 - 2024.01: Graduate Teaching Assistant for the Chinese course **"Multiscale Materials Modeling and Simulation"**
+- 2023.09 - 2024.01: Graduate Teaching Assistant for the Chinese course **"Multiscale Materials Modeling and Simulation(MMMS)"**
     - [LaTeX & Markdown Template for Report and Assignment of MMMS](https://github.com/Bit-Part-Young/report-template-MMMS)
     - [Typst Template for Report and Assignment of MMMS (WIP)](https://github.com/Bit-Part-Young/report-template-MMMS-typst)
     - [Scripts for MMMS ](https://github.com/Bit-Part-Young/MMMS-scripts)
     - [Homework Questions for MMMS](https://github.com/Bit-Part-Young/MMMS-homework-questions)
-- 2021.09 - 2022.01, 2022.09 - 2023.01: Undergraduate Teaching Assistant for the English course **"Mechanical Behavior of Materials"**
+        - Web: [Homework Questions for MMMS](https://seekanotherland.xyz/MMMS-homework-questions/)
+- 2021.09 - 2022.01, 2022.09 - 2023.01: Undergraduate Teaching Assistant for the English course **"Mechanical Behavior of Materials(MBM)"**
     - [Course Questions for MBM](https://github.com/Bit-Part-Young/MBM-course-questions)
+        - Web: [Course Questions for MBM](https://seekanotherland.xyz/MBM-course-questions/)
     - [Homework Questions for MBM](https://github.com/Bit-Part-Young/MBM-homework-questions)
+        - Web: [Homework Questions for MBM](https://seekanotherland.xyz/MBM-homework-questions/)
 
 ### Misc
 
 - [Graduate Course Resourses for SMSE at SJTU](https://github.com/Bit-Part-Young/courses-mse-sjtu)
 - [Undergraduate Course Resourses for SMSE at USTB](https://github.com/Bit-Part-Young/courses-mse-ustb)
+    - Web: [Undergraduate Course Resourses for SMSE at USTB](https://seekanotherland.xyz/courses-mse-ustb/)
+- [obsidian-config](https://github.com/Bit-Part-Young/obsidian-config)
+    - Web: [obsidian-config](https://seekanotherland.xyz/obsidian-config/)
