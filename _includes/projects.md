@@ -44,4 +44,4 @@ Note: **Data of above projects will be made available on request.**
 - [Undergraduate Course Resourses for SMSE at USTB](https://github.com/Bit-Part-Young/courses-mse-ustb)
     - Web: [Undergraduate Course Resourses for SMSE at USTB](https://seekanotherland.xyz/courses-mse-ustb/)
 - [obsidian-config](https://github.com/Bit-Part-Young/obsidian-config)
-    - Web: [obsidian-config](https://seekanotherland.xyz/obsidian-config/)
+    - Documentation: [Obsidian config documentation](https://seekanotherland.xyz/obsidian-config/)
