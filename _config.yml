@@ -8,16 +8,16 @@ affiliation: Shanghai Jiao Tong University
 email: yangsl2126@sjtu.edu.cn
 
 # Search Engine Optimization (SEO)
-keywords: yaoyao liu, liu yaoyao, yaoyaoliu, liuyaoyao
+keywords: Shenlu Yang
 canonical: https://www.cs.jhu.edu/~yyliu/
-description: Yaoyao Liu is a postdoctoral fellow at Johns Hopkins University. His research lies in meta-learning, incremental learning, and image generation.
+description: Shenlu Yang is a PhD Candidate at Shanghai Jiao Tong University.
 
 # The option is used to enable the Johns Hopkins template.
 enable_hopkins_logo: false
 # enable_hopkins_logo: true
 
 # The option is used to show the last update time.
-enable_last_update: false
+enable_last_update: true  # false
 
 # Links
 link_type: icon #text/icon
@@ -29,7 +29,6 @@ github_link: https://github.com/Bit-Part-Young/
 
 # Images 
 avatar: ./assets/img/yangsl_circle.jpg
-# avatar: ./assets/img/yangsl.jpg
 # favicon: ./assets/img/favicon.png
 # favicon_dark: ./assets/img/favicon-dark.png
 
