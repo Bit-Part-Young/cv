@@ -5,7 +5,7 @@
 ### Computational Materials Science tools
 
 - VASP, LAMMPS
-- ICET
+- ICET, ACE
 - atomate, pymatgen, ase, etc
 
 <!-- - Computational Materials Science softwares/programs: VASP, LAMMPS; ICET; atomate, pymatgen, etc
