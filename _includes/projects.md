@@ -11,8 +11,7 @@ Note: **Data of above projects will be made available on request.**
 
 ### Programming Related
 
-- [spt: Scientific matplotlib plot rcParams configuration template python package.](https://github.com/Bit-Part-Young/spt)
-    - Documentation: [spt Documentation](https://seekanotherland.xyz/spt/)
+- [spt: Scientific matplotlib plot rcParams configuration template python package.](https://seekanotherland.xyz/spt/)
 - [Programs Test Scripts for Research](https://github.com/Bit-Part-Young/programs-test)
 - [Linux Dotfiles](https://github.com/Bit-Part-Young/dotfiles)
 
