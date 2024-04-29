@@ -34,7 +34,7 @@ Note: **Data of above projects will be made available on request.**
 - [Academic CV](https://seekanotherland.xyz/cv/)
 - [Personal Blog - Hexo - Butterfly](https://seekanotherland.xyz/hexo-demo/)
 - [Personal Blog - Hexo - Matery](https://seekanotherland.xyz/hexo-matery-demo/)
-- [Personal Blog - Jekyll - Chirpy](https://seekanotherland.xyz/hexo-jekyll-demo/)
+- [Personal Blog - Jekyll - Chirpy](https://seekanotherland.xyz/jekyll-demo/)
 - [Personal Blog - Docusaurus](https://seekanotherland.xyz/docusaurus-demo/)
 - [YSL Gallery](https://seekanotherland.xyz/ysl-gallery/)
 - [MkDocs Template](https://seekanotherland.xyz/mkdocs-template/)
