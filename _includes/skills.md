@@ -1,6 +1,10 @@
 <h1 id="skills"></h1>
 
-<h2 style="margin: 60px 0px 10px;">Skills</h2>
+<h2 style="margin: 60px 0px 10px;">
+    <i class="fa-solid fa-wrench" style="margin-right: 10px;"></i>
+    Skills
+</h2>
+
 
 ### Computational Materials Science tools
 
@@ -20,8 +24,8 @@
 ![C++](https://img.shields.io/badge/-C%2b%2b-00599c?style=flat-square&logo=C%2b%2b&logoColor=fff)
 ![Fortran](https://img.shields.io/badge/-Fortran-734f96?style=flat-square&logo=fortran&logoColor=fff)
 ![Julia](https://img.shields.io/badge/-Julia-9558b2?style=flat-square&logo=julia&logoColor=fff)
+...
 
 ### Markup language
 
-- ![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=fff)
-- typst
+- Markdown、LaTeX、Typst

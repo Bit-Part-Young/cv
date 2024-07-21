@@ -1,6 +1,9 @@
 <h1 id="projects"></h1>
 
-<h2 style="margin: 60px 0px 10px;">Projects</h2>
+<h2 style="margin: 60px 0px 10px;">
+    <i class="fa-solid fa-code" style="margin-right: 10px;"></i>
+    Projects
+</h2>
 
 ### Projects Related
 
@@ -11,19 +14,21 @@ Note: **Data of above projects will be made available on request.**
 
 ### Programming Related
 
-- [spt: Scientific matplotlib plot rcParams configuration template python package.](https://seekanotherland.xyz/spt/)
-- [Programs Test Scripts for Research](https://github.com/Bit-Part-Young/programs-test)
+- [spt: Scientific matplotlib plot rcParams configuration template python package.](https://Bit-Part-Young/spt/)
+- [Scripts in Computational Material Science](https://github.com/Bit-Part-Young/scripst)
 - [Linux Dotfiles](https://github.com/Bit-Part-Young/dotfiles)
 
 ### Course Teaching Assistant Related
 
-- 2023.09 - 2024.01: Graduate Teaching Assistant for the Chinese course **"Multiscale Materials Modeling and Simulation"**
+Note: MMMS - Multiscale Materials Modeling and Simulation, MBM - Mechanical Behavior of Materials
+
+- 2023.09 - 2024.01: **MMMS**, Graduate, Chinese
     - [LaTeX & Markdown Template for Report and Assignment of MMMS](https://github.com/Bit-Part-Young/report-template-MMMS)
     - [Typst Template for Report and Assignment of MMMS](https://github.com/Bit-Part-Young/report-template-MMMS-typst)
     - [Scripts for MMMS](https://github.com/Bit-Part-Young/MMMS-scripts)
     - [Homework Questions for MMMS](https://seekanotherland.xyz/MMMS-homework-questions/)
 
-- 2021.09 - 2022.01, 2022.09 - 2023.01: Undergraduate Teaching Assistant for the English course **"Mechanical Behavior of Materials"**
+- 2021.09 - 2022.01, 2022.09 - 2023.01: **MBM**, Undergraduate, English
     - [Course Questions for MBM](https://seekanotherland.xyz/MBM-course-questions/)
     - [Homework Questions for MBM](https://seekanotherland.xyz/MBM-homework-questions/)
 
@@ -36,7 +41,9 @@ Note: **Data of above projects will be made available on request.**
 - [Personal Blog - Hexo - Matery](https://seekanotherland.xyz/hexo-matery-demo/)
 - [Personal Blog - Jekyll - Chirpy](https://seekanotherland.xyz/jekyll-demo/)
 - [Personal Blog - Docusaurus](https://seekanotherland.xyz/docusaurus-demo/)
+- [Personal Blog - Vuepress](https://seekanotherland.xyz/vuepress-demo/)
 - [YSL Gallery](https://seekanotherland.xyz/ysl-gallery/)
+- [YSL Gallery](https://sgallery.eekanotherland.xyz/)
 - [MkDocs Template](https://seekanotherland.xyz/mkdocs-template/)
 
 ### Misc
