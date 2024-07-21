@@ -2,9 +2,12 @@
 .topnav {
     background-color: #002D72;
     overflow: hidden;
-	position:fixed;
-	z-index:999;
+	  position:fixed;
+	  z-index:999;
     width:100%;
+    /* display: flex; */
+    /* align-items: center; */
+    /* justify-content: center; */
   }
 
 
@@ -18,7 +21,7 @@
 
   .topnav img {
     margin-bottom:-16.5pt;
-    margin-top:-12.5pt;
+    margin-top:-4.5pt;
     margin-left:30%;
   }
   

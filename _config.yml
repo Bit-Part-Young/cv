@@ -2,15 +2,15 @@
 title: Shenlu Yang
 position: PhD Candidate
 affiliation: Shanghai Jiao Tong University
-# affiliation_link: https://cs.jhu.edu/
-# affiliation_logo: ./assets/img/sjtu-logo.png
+affiliation_link: https://seekanotherland.xyz
+affiliation_logo: ./assets/img/sjtu-logo.svg
 # affiliation_logo: ./assets/img/university-logo-small-horizontal-white-156eae9527.svg
 email: yangsl2126@sjtu.edu.cn
 
 # Search Engine Optimization (SEO)
 keywords: Shenlu Yang
-canonical: https://www.cs.jhu.edu/~yyliu/
-description: Shenlu Yang is a PhD Candidate at Shanghai Jiao Tong University.
+canonical: https://seekanotherland.xyz/cv
+description: PhD Candidate at Shanghai Jiao Tong University.
 
 # The option is used to enable the Johns Hopkins template.
 enable_hopkins_logo: false
@@ -24,6 +24,7 @@ link_type: icon #text/icon
 # google_scholar: https://scholar.google.com/citations?user=Uf9GqRsAAAAJ
 cv_link: https://github.com/Bit-Part-Young/cv/blob/main/assets/CV_Shenlu_Yang.pdf
 github_link: https://github.com/Bit-Part-Young/
+orcid_link: https://orcid.org/0009-0003-5597-1234
 # linkedin: https://www.linkedin.com/in/liuyaoyao/
 # twitter: https://twitter.com/YaoyaoLiu1/
 

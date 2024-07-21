@@ -60,7 +60,7 @@
     
     <div class="topnav">
 
-      <a href="{{ site.affiliation_link }}"><img width="190" src="{{ site.affiliation_logo }}"></a>
+      <a href="{{ site.affiliation_link }}"><img width="170" src="{{ site.affiliation_logo }}"></a>
 
       <div id="myLinks">
       {% include navigation.md %}
@@ -144,6 +144,13 @@
         {% if site.github_link %}
         <a style="margin: 0 5px 0 0" href="{{ site.github_link }}">
           <i class="fab fa-github"></i>
+        </a>
+        {% endif %}
+
+        {% if site.orcid_link %}
+        <a style="margin: 0 5px 0 0" href="{{ site.orcid_link }}">
+          <i class="fab fa-orcid"></i>
+          <!-- <img src="./assets/img/orcid.svg" alt="ORCID" width="16" height="16"> -->
         </a>
         {% endif %}
 
