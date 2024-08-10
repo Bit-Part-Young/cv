@@ -9,7 +9,7 @@ layout: homepage
     Short Bio
 </h2>
 
-I'm currently a computational material science PhD candidate supervised by professor Lingti Kong at **group of Non-Equilibrium Solidification and Metastable Materials** at Shanghai Jiao Tong University.
+I'm currently a computational material science PhD Candidate supervised by professor Lingti Kong at **group of Non-Equilibrium Solidification and Metastable Materials** at Shanghai Jiao Tong University.
 
 
 {% include_relative _includes/research-interests.md %}

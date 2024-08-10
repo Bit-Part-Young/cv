@@ -5,4 +5,5 @@
     Research Interests
 </h2>
 
-- Short Range Order and Phase Stability of Ti2AlNb based Multi-principal Element Alloys
+- Short Range Order and Phase Stability of Ti2AlNb based Multi-principal Element Alloys.
+
