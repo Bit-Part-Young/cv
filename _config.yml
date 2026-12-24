@@ -1,52 +1,44 @@
-# Basic Information 
+# Basic Information
+tab_title: SLY | SJTU | PhD
 title: Shenlu Yang
-position: PhD Candidate
+title_zh: 杨伸炉
+position: Ph.D. Candidate
+position_zh: 博士研究生
 affiliation: Shanghai Jiao Tong University
-affiliation_link: https://seekanotherland.xyz
-affiliation_logo: ./assets/img/sjtu-logo.svg
-# affiliation_logo: ./assets/img/university-logo-small-horizontal-white-156eae9527.svg
+affiliation_zh: 上海交通大学
+affiliation_link: https://smse.sjtu.edu.cn/
+affiliation_logo_light: ./assets/img/sjtu-smse-light.png
+affiliation_logo_dark: ./assets/img/sjtu-smse-dark.png
 email: yangsl2126@sjtu.edu.cn
 
 # Search Engine Optimization (SEO)
-keywords: Shenlu Yang
-canonical: https://seekanotherland.xyz/cv
-description: PhD Candidate at Shanghai Jiao Tong University.
-
-# The option is used to enable the Johns Hopkins template.
-enable_hopkins_logo: false
-# enable_hopkins_logo: true
-
-# The option is used to show the last update time.
-enable_last_update: true  # false
+keywords: Shenlu Yang, 杨伸炉, Computational Materials Science, Shanghai Jiao Tong University, Machine Learning Potentials, High-Entropy Alloys
+description: Shenlu Yang is a Ph.D. Candidate in Materials Science and Engineering at Shanghai Jiao Tong University.
+canonical: https://bit-part-young.github.io/cv
 
 # Links
-link_type: icon #text/icon
-# google_scholar: https://scholar.google.com/citations?user=Uf9GqRsAAAAJ
-cv_link: https://github.com/Bit-Part-Young/cv/blob/main/assets/CV_Shenlu_Yang.pdf
-github_link: https://github.com/Bit-Part-Young/
+# google_scholar: https://scholar.google.com/citations?user=XXXXXXXXXXXX
+# cv_link: ./assets/CV_Shenlu_Yang.pdf
+github_link: https://github.com/Bit-Part-Young
 orcid_link: https://orcid.org/0009-0003-5597-1234
-# linkedin: https://www.linkedin.com/in/liuyaoyao/
-# twitter: https://twitter.com/YaoyaoLiu1/
 
-# Images 
+# Images
 avatar: ./assets/img/yangsl_circle.jpg
-# favicon: ./assets/img/favicon.png
-# favicon_dark: ./assets/img/favicon-dark.png
+favicon: ./assets/img/sjtu_badge.png
+favicon_dark: ./assets/img/sjtu_badge.png
 
-# Footnotes
-# footnote: Feel free to use my website's source code.
-# footnote_link: https://github.com/yaoyao-liu/minimal-light
+# Options
+enable_footnote: true
+enable_last_update: true
+auto_dark_mode: true
+font: "Serif" # "Serif" or "Sans Serif"
 
-# Analytics
-# Please remove the following lines about analytics services if you fork my project. 
-# Otherwise, the analytics information of your website will be recorded to my ClustrMaps accounts.
-# clustrmaps_id: CJD8XwsJhSyQ6sbsU-Gw0cNcUlbah7KW3xvHN2QlwW0
-
-# The following files will be removed from the generated website.
+# Exclude non-site and private files from Jekyll build
 exclude:
-  - build.sh
   - Gemfile
   - Gemfile.lock
   - README.md
   - LICENSE
-  - CNAME
+  - 杨伸炉-简历7.pdf
+  - 基于第一性原理的广义层错能高通量计算软件-软著证书.pdf
+  - 基于第一性原理的广义层错能高通量计算软件-软著证书.png

@@ -1,9 +1,46 @@
 main:
 
-  - title: Effect of alloying elements on zinc-induced liquid metal embrittlement in steels - A first-principles study
-    authors: Haojie Mei, Luyao Cheng, Liang Chen, <strong>Shenlu Yang</strong>, Feifei Wang, Jinfu Li, Lingti Kong
-    conference_short: CMS
-    # conference: Under review.
-    pdf: https://doi.org/10.1016/j.commatsci.2024.113104
-    # bibtex: https://bib.yliu.me/arXiv23_1.txt
-    image: https://ars.els-cdn.com/content/image/1-s2.0-S0927025624003252-ga1_lrg.jpg
+  - title: "High-Throughput First-Principles Generalized Stacking Fault Energy Calculation Software (HTGSFE) V1.0"
+    title_zh: "基于第一性原理的广义层错能高通量计算软件［简称：HTGSFE］V1.0"
+    authors: "Copyright Holder: Shanghai Jiao Tong University"
+    authors_zh: "著作权人：上海交通大学"
+    conference_short: "Software"
+    conference_short_zh: "软件著作权"
+    conference: "Computer Software Copyright, Reg. No. 2025SR1857884, Sep. 24, 2025"
+    conference_zh: "计算机软件著作权，登记号：2025SR1857884，2025 年 09 月 24 日"
+    image: "./assets/teaser/software_htgsfe.jpg"
+
+  - title: "Local chemical inhomogeneities in Al-containing multi-principal element alloys explored by utilizing an ab-initio based approach"
+    authors: "Min Wang, <strong>Shenlu Yang</strong>, Tao Yang, Lingti Kong, Jinfu Li"
+    conference_short: "Acta Mater."
+    conference: "Acta Materialia, 2026, 309: 122090"
+    pdf: "https://doi.org/10.1016/j.actamat.2026.122090"
+    image: "./assets/teaser/actamat2026_mpea.jpg"
+
+  - title: "Tuning grain-boundary cohesion and chemical ordering via trace boron in BCC Ti–Al–Nb alloy"
+    authors: "Lin Yang, Min Wang, Haojie Mei, Boqiang Wu, Zhiqiang Bu, <strong>Shenlu Yang</strong>, Lingti Kong, Jinfu Li"
+    conference_short: "Acta Mater."
+    conference: "Acta Materialia, 2026, 321: 122788"
+    pdf: "https://doi.org/10.1016/j.actamat.2026.122788"
+    image: "./assets/teaser/actamat2026_boron.jpg"
+
+  - title: "Effects of Ni on evolution of interstitials and dislocation loops under uniaxial tensile stress in Fe-Ni system"
+    authors: "Shubin Li, Miaosen Yu, Wenxue Ma, <strong>Shenlu Yang</strong>, Luyao Cheng, Jinfu Li, Liang Chen, Ning Gao, Lingti Kong"
+    conference_short: "JNM"
+    conference: "Journal of Nuclear Materials, 2025, 617: 156159"
+    pdf: "https://doi.org/10.1016/j.jnucmat.2025.156159"
+    image: "./assets/teaser/jnm2025_feni.jpg"
+
+  - title: "Effect of alloying elements on zinc-induced liquid metal embrittlement in steels: A first-principles study"
+    authors: "Haojie Mei, Luyao Cheng, Liang Chen, <strong>Shenlu Yang</strong>, Feifei Wang, Jinfu Li, Lingti Kong"
+    conference_short: "CMS"
+    conference: "Computational Materials Science, 2024, 242: 113104"
+    pdf: "https://doi.org/10.1016/j.commatsci.2024.113104"
+    image: "./assets/teaser/cms2024_lme.jpg"
+
+  - title: "Performance-driven tailoring of Si content in Zr-containing multi-component Nb<sub>ss</sub>/γ-Nb<sub>5</sub>Si<sub>3</sub> in-situ composites: Microstructure, mechanical properties and oxidation behavior"
+    authors: "Chengkang Qi, Zhifeng Zhang, Xiaohan Cui, <strong>Shenlu Yang</strong>, Bingqian Cao, Shudong Huang, Erxing Tu, Shurong Li, Yanchang Liu, Fei Li"
+    conference_short: "JAC"
+    conference: "Journal of Alloys and Compounds, 2026, 1080: 190316"
+    pdf: "https://doi.org/10.1016/j.jallcom.2026.190316"
+    image: "./assets/teaser/jac2026_nbsi.jpg"

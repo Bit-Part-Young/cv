@@ -1,225 +1,277 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.lang | default: "en-US" }}" data-lang="en" data-theme="light">
   <head>
-    <title>{{ site.title }}'s Homepage</title>
+    <title>{{ site.tab_title | default: site.title }}</title>
 
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-    <meta name="description" content="{{ site.title }}">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ site.description }}">
+    {% if site.keywords %}
     <meta name="keywords" content="{{ site.keywords }}">
+    {% endif %}
+    {% if site.canonical %}
+    <link rel="canonical" href="{{ site.canonical }}"/>
+    {% endif %}
 
+    {% assign avatar_url = site.avatar %}
+    {% unless avatar_url contains "://" or avatar_url == "" %}
+      {% assign clean_avatar = avatar_url | remove_first: "./" %}
+      {% assign avatar_url = site.canonical | append: "/" | append: clean_avatar %}
+    {% endunless %}
     <meta property="og:type" content="website">
     <meta property="og:title" content="{{ site.title }} | {{ site.affiliation }}">
     <meta property="og:url" content="{{ site.canonical }}">
     <meta property="og:site_name" content="{{ site.title }} | {{ site.affiliation }}">
     <meta property="og:description" content="{{ site.description }}">
-    <meta property="og:locale" content="default">
-    <meta property="og:image" content="{{ site.avatar }}">
+    <meta property="og:image" content="{{ avatar_url }}">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="{{ site.title }} | {{ site.affiliation }}">
     <meta name="twitter:description" content="{{ site.description }}">
-    <meta name="twitter:image" content="{{ site.avatar }}">
+    <meta name="twitter:image" content="{{ avatar_url }}">
 
-    <link rel="canonical" href="{{site.canonical}}"/>
+    {% if site.favicon_dark %}
     <link rel="icon" media="(prefers-color-scheme:dark)" href="{{ site.favicon_dark }}" type="image/png" />
+    {% endif %}
+    {% if site.favicon %}
     <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}" type="image/png" />
-    <link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin=anonymous>
+    {% endif %}
+    <script src="./assets/js/favicon-switcher.js" defer></script>
+
+    <script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var urlLang = params.get('lang');
+        var savedLang = null;
+        var savedTheme = null;
+        try {
+          savedLang = localStorage.getItem('cv-lang');
+          savedTheme = localStorage.getItem('cv-theme');
+        } catch (e) {}
+        var lang = (urlLang === 'zh' || urlLang === 'en') ? urlLang : ((savedLang === 'zh' || savedLang === 'en') ? savedLang : 'en');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = (savedTheme === 'dark' || savedTheme === 'light') ? savedTheme : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-lang', lang);
+        document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-CN' : 'en-US');
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.loli.net" crossorigin>
+    <link rel="preconnect" href="https://gstatic.loli.net" crossorigin>
+    <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Ubuntu+Mono&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.loli.net/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Ubuntu+Mono&display=swap"></noscript>
+    {% if site.font == "Sans Serif" %}
+    <link rel="stylesheet" href="./assets/css/font_sans_serif.css">
+    {% else %}
+    <link rel="stylesheet" href="./assets/css/font.css">
+    {% endif %}
     <link rel="stylesheet" href="./assets/css/style.css">
-    <link rel="stylesheet" href="./assets/css/pub.css">
-    <link rel="stylesheet" href="./assets/css/nav.css">
-    
-    <script src="./assets/js/github-stars.js"></script>
-    <script type="text/javascript" src="./assets/js/jquery.js"></script>
-    <script src="./assets/js/favicon-switcher.js" type="application/javascript"></script>
-    
-    <script type="text/javascript">
-      function toggle_vis(id) {
-          var e = document.getElementById(id);
-          if (e.style.display == 'none')
-              e.style.display = 'inline';
-          else
-              e.style.display = 'none';
-      }
-   </script>
-
-   <script>
-      function myFunction() {
-      var x = document.getElementById("myLinks");
-      if (x.style.display === "block") {
-        x.style.display = "none";
-      } else {
-        x.style.display = "block";
-      }
-      }
-   </script>
-   
-
+    <link rel="stylesheet" href="./assets/css/publications.css">
   </head>
   <body>
-    
-    <div class="topnav">
+    <nav class="topbar" aria-label="Primary navigation">
+      <div class="topbar-inner">
+        <a class="topbar-brand" href="{{ site.affiliation_link | default: '#' }}" target="_blank" rel="noopener">
+          {% if site.affiliation_logo_light %}
+          <img class="topbar-logo logo-light" src="{{ site.affiliation_logo_light }}" alt="{{ site.affiliation }} - SMSE">
+          <img class="topbar-logo logo-dark" src="{{ site.affiliation_logo_dark | default: site.affiliation_logo_light }}" alt="{{ site.affiliation }} - SMSE">
+          {% else %}
+          <span class="topbar-title">{{ site.title }}</span>
+          {% endif %}
+        </a>
 
-      <a href="{{ site.affiliation_link }}"><img width="170" src="{{ site.affiliation_logo }}"></a>
+        <div class="topbar-right">
+          <div class="topbar-links" id="topbar-links">
+            <a href="#about-me" onclick="return goSection('about-me')"><span class="lang-en">Bio</span><span class="lang-zh">简介</span></a>
+            <a href="#education" onclick="return goSection('education')"><span class="lang-en">Education</span><span class="lang-zh">教育</span></a>
+            <a href="#awards" onclick="return goSection('awards')"><span class="lang-en">Awards</span><span class="lang-zh">荣誉</span></a>
+            <a href="#skills" onclick="return goSection('skills')"><span class="lang-en">Skills</span><span class="lang-zh">技能</span></a>
+            <a href="#projects" onclick="return goSection('projects')"><span class="lang-en">Projects</span><span class="lang-zh">项目</span></a>
+            <a href="#publications" onclick="return goSection('publications')"><span class="lang-en">Publications</span><span class="lang-zh">成果</span></a>
+          </div>
 
-      <div id="myLinks">
-      {% include navigation.md %}
+          <div class="topbar-controls">
+            <div class="lang-switch" role="group" aria-label="Language switcher">
+              <button type="button" id="btn-lang-en" onclick="setLang('en')">EN</button>
+              <button type="button" id="btn-lang-zh" onclick="setLang('zh')">中文</button>
+            </div>
+
+            <button type="button" class="theme-toggle" id="btn-theme-toggle" onclick="toggleTheme()" aria-label="Toggle color theme" title="Toggle Light / Dark Mode">
+              <i class="fa-solid fa-moon" id="theme-icon"></i>
+            </button>
+
+            <button type="button" class="menu-toggle" id="btn-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+          </div>
+        </div>
       </div>
+    </nav>
 
-      <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-        <i class="fa fa-bars"></i>
-      </a>
-      
-    </div>
-    
-
-    <script src="./assets/js/vanilla-back-to-top.min.js"></script>
-    <script>addBackToTop({
-        backgroundColor: '#fff',
-        innerHTML: 'Back to Top',
-        textColor: '#333'
-      })
-    </script>
-    <style>
-        #back-to-top {
-          border: 1px solid #ccc;
-          border-radius: 0;
-          font-size: 15px;
-          width: 100px;
-          text-align: center;
-          line-height: 30px;
-          height: 30px;
-        }
-    </style>
-    
     <div class="wrapper">
       <header>
-        
         {% if site.avatar %}
-        <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
+        <a class="image avatar"><img src="{{ site.avatar }}" alt="{{ site.title }}" /></a>
         {% endif %}
 
-        <h1>{{ site.title }}</h1>
+        <h1>
+          <span class="lang-en">{{ site.title }}</span>
+          <span class="lang-zh">{{ site.title_zh | default: site.title }}</span>
+        </h1>
 
         {% if site.position %}
-        <position style="font-size:1.10rem;">{{ site.position }}</position>
+        <position>
+          <span class="lang-en">{{ site.position }}</span>
+          <span class="lang-zh">{{ site.position_zh | default: site.position }}</span>
+        </position>
         <br>
         {% endif %}
+
         {% if site.affiliation %}
-        <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
+        {% if site.affiliation_link %}
+        <a href="{{ site.affiliation_link }}" target="_blank" rel="noopener">
+          <autocolor>
+            <span class="lang-en">{{ site.affiliation }}</span>
+            <span class="lang-zh">{{ site.affiliation_zh | default: site.affiliation }}</span>
+          </autocolor>
+        </a>
+        {% else %}
+        <autocolor>
+          <span class="lang-en">{{ site.affiliation }}</span>
+          <span class="lang-zh">{{ site.affiliation_zh | default: site.affiliation }}</span>
+        </autocolor>
+        {% endif %}
         <br>
         {% endif %}
+
         {% if site.email %}
-        <email>{{ site.email }}</email>
-        {% endif %}
-        {% if site.email2 %}
-        <br>
-        <email>{{ site.email2 }}</email>
-        {% endif %}
-        
-        <br>
-        <br>
-
-        {% if site.link_type == 'text' %}
-        [<a href="{{ site.google_scholar }}">Google Scholar</a>]
-        <br>
-        [<a href="{{ site.cv_link }}">Curriculum Vitae</a>]
-        <br>
+        <email><a href="mailto:{{ site.email }}"><autocolor>{{ site.email }}</autocolor></a></email>
         {% endif %}
 
-        {% if site.link_type == 'icon' %}
+        <br>
+        <br>
         <div class="social-icons">
-        {% if site.google_scholar %}
-        <a style="margin: 0 5px 0 0" href="{{ site.google_scholar }}">
-          <i class="ai ai-google-scholar" style="font-size:1.2rem"></i>
-        </a>  
-        {% endif %}
+          {% if site.google_scholar %}
+          <a href="{{ site.google_scholar }}" target="_blank" rel="noopener" title="Google Scholar">
+            <i class="ai ai-google-scholar"></i>
+          </a>
+          {% endif %}
 
-        {% if site.cv_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.cv_link }}">
-          <i class="ai ai-cv" style="font-size:1.3rem;"></i>
-        </a>
-        {% endif %}
+          {% if site.cv_link %}
+          <a href="{{ site.cv_link }}" target="_blank" rel="noopener" title="CV (PDF)">
+            <i class="ai ai-cv"></i>
+          </a>
+          {% endif %}
 
-        {% if site.github_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.github_link }}">
-          <i class="fab fa-github"></i>
-        </a>
-        {% endif %}
+          {% if site.github_link %}
+          <a href="{{ site.github_link }}" target="_blank" rel="noopener" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          {% endif %}
 
-        {% if site.orcid_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.orcid_link }}">
-          <i class="fab fa-orcid"></i>
-          <!-- <img src="./assets/img/orcid.svg" alt="ORCID" width="16" height="16"> -->
-        </a>
-        {% endif %}
+          {% if site.orcid_link %}
+          <a href="{{ site.orcid_link }}" target="_blank" rel="noopener" title="ORCID">
+            <i class="fab fa-orcid"></i>
+          </a>
+          {% endif %}
 
-        {% if site.linkedin %}
-        <a style="margin: 0 5px 0 0" href="{{ site.linkedin }}">
-          <i class="fab fa-linkedin"></i>
-        </a>
-        {% endif %}
+          {% if site.linkedin %}
+          <a href="{{ site.linkedin }}" target="_blank" rel="noopener" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          {% endif %}
 
-        {% if site.twitter %}
-        <a style="margin: 0 0 0 0" href="{{ site.twitter }}">
-          <i class="fab fa-x-twitter"></i>
-        </a>
-        {% endif %}
+          {% if site.twitter %}
+          <a href="{{ site.twitter }}" target="_blank" rel="noopener" title="X / Twitter">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+          {% endif %}
         </div>
-        {% endif %}
         <br>
-
       </header>
+
       <section>
+        {{ content }}
 
-      {{ content }}
-
-      <br>
-
-      {% if site.enable_last_update %}
-      <small>Last Update:
-            <script>
-              const monthNames = ["January", "Februray", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"
-              ];
-              var modiDate = new Date(document.lastModified);
-              var showAs = modiDate.getDate() + ". " + monthNames[modiDate.getMonth()] + " " + modiDate.getFullYear();
-              document.write(showAs);
-            </script>
-      </small> 
-      {% endif %}
-
-      {% if site.footnote %}
-      <div style="font: 12px/1.2 Crimson Pro, serif">
         <br>
-        <a href="{{ site.footnote_link }}" rel="noopener">{{ site.footnote }}</a>
-      </div>
-      {% endif %}
 
-      <br>
-      {% if site.clustrmaps_id %}
-      <div style="width:100px; pointer-events: none;">
-      <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=043361&w=153&t=n&d={{ site.clustrmaps_id }}&co=ffffff&cmo=3eb7f0&ct=043361'></script>
-      </div>
-      {% endif %}
-      
-      </section>
-      <footer>
-        <div style="font: 12px/1.2 Crimson Pro, serif">
-        <p>
-        <small>
-        {% if site.imprint %}
-        <a href="{{ site.imprint }}" rel="noopener"><autocolor>Imprint / Impressum</autocolor></a><br>
-        {% endif %}
-        {% if site.data_protection %}
-        <a href="{{ site.data_protection }}" rel="noopener"><autocolor>Data Protection / Datenschutzhinweis</autocolor></a>
-        {% endif %}
+        {% if site.enable_last_update %}
+        <small class="last-update">
+          <span class="lang-en">Last updated: {{ site.time | date: "%B %-d, %Y" }}</span>
+          <span class="lang-zh">最后更新：{{ site.time | date: "%Y 年 %m 月 %d 日" }}</span>
         </small>
-        </p>
-        </div>
-        <br>
-        <br>
-      </footer>
+        {% endif %}
+
+        {% if site.enable_footnote %}
+        <p><small>Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
+        {% endif %}
+      </section>
+
+      <footer></footer>
     </div>
-    <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
+
+    <script>
+      function setLang(lang) {
+        if (lang !== 'en' && lang !== 'zh') return;
+        document.documentElement.setAttribute('data-lang', lang);
+        document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-CN' : 'en-US');
+        document.title = '{{ site.tab_title | default: site.title }}';
+        try { localStorage.setItem('cv-lang', lang); } catch (e) {}
+        var enBtn = document.getElementById('btn-lang-en');
+        var zhBtn = document.getElementById('btn-lang-zh');
+        if (enBtn && zhBtn) {
+          enBtn.classList.toggle('active', lang === 'en');
+          zhBtn.classList.toggle('active', lang === 'zh');
+        }
+      }
+
+      function applyTheme(theme) {
+        if (theme !== 'light' && theme !== 'dark') return;
+        document.documentElement.setAttribute('data-theme', theme);
+        try { localStorage.setItem('cv-theme', theme); } catch (e) {}
+        var icon = document.getElementById('theme-icon');
+        if (icon) {
+          icon.className = theme === 'dark' ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+        }
+      }
+
+      function toggleTheme() {
+        var current = document.documentElement.getAttribute('data-theme') || 'light';
+        applyTheme(current === 'dark' ? 'light' : 'dark');
+      }
+
+      function toggleMobileMenu() {
+        var links = document.getElementById('topbar-links');
+        var btn = document.getElementById('btn-menu-toggle');
+        if (!links || !btn) return;
+        var open = links.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+
+      function goSection(baseId) {
+        var lang = document.documentElement.getAttribute('data-lang') || 'en';
+        var targetId = (lang === 'zh' && baseId !== 'publications') ? (baseId + '-zh') : baseId;
+        var el = document.getElementById(targetId) || document.getElementById(baseId);
+        var links = document.getElementById('topbar-links');
+        var menuBtn = document.getElementById('btn-menu-toggle');
+        if (links) links.classList.remove('open');
+        if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+        if (el) {
+          var topbar = document.querySelector('.topbar');
+          var offset = (topbar ? topbar.offsetHeight : 58) + 16;
+          var y = el.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+          return false;
+        }
+        return true;
+      }
+
+      setLang(document.documentElement.getAttribute('data-lang') || 'en');
+      applyTheme(document.documentElement.getAttribute('data-theme') || 'light');
+    </script>
   </body>
 </html>
