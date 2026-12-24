@@ -95,10 +95,7 @@
           </div>
 
           <div class="topbar-controls">
-            <div class="lang-switch" role="group" aria-label="Language switcher">
-              <button type="button" id="btn-lang-en" onclick="setLang('en')">EN</button>
-              <button type="button" id="btn-lang-zh" onclick="setLang('zh')">中文</button>
-            </div>
+            <button type="button" class="lang-toggle" id="btn-lang-toggle" onclick="toggleLang()" aria-label="切换到中文" title="Switch Language">中</button>
 
             <button type="button" class="theme-toggle" id="btn-theme-toggle" onclick="toggleTheme()" aria-label="Toggle color theme" title="Toggle Light / Dark Mode">
               <i class="fa-solid fa-moon" id="theme-icon"></i>
@@ -221,12 +218,16 @@
         document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-CN' : 'en-US');
         document.title = '{{ site.tab_title | default: site.title }}';
         try { localStorage.setItem('cv-lang', lang); } catch (e) {}
-        var enBtn = document.getElementById('btn-lang-en');
-        var zhBtn = document.getElementById('btn-lang-zh');
-        if (enBtn && zhBtn) {
-          enBtn.classList.toggle('active', lang === 'en');
-          zhBtn.classList.toggle('active', lang === 'zh');
+        var btn = document.getElementById('btn-lang-toggle');
+        if (btn) {
+          btn.textContent = lang === 'zh' ? 'EN' : '中';
+          btn.setAttribute('aria-label', lang === 'zh' ? 'Switch to English' : '切换到中文');
         }
+      }
+
+      function toggleLang() {
+        var current = document.documentElement.getAttribute('data-lang') || 'en';
+        setLang(current === 'zh' ? 'en' : 'zh');
       }
 
       function applyTheme(theme) {
